@@ -8,4 +8,4 @@ Best on a desktop computer with a mouse, a keyboard and a recent graphics card. 
 
 This repository holds the built game only.
 
-Imagery: USGS National Map, NASA Blue Marble and Black Marble, AWS Terrain Tiles. Coastlines: Natural Earth. Software licences: [NOTICES.txt](NOTICES.txt).
+Imagery: USGS National Map, NASA Blue Marble and Black Marble, AWS Terrain Tiles. Coastlines: Natural Earth. Sound recordings, public domain or CC0, from Wikimedia Commons: F110 engine test, 177th Fighter Wing, by Andrew Moseley, US Air National Guard; Explosions-LS100155 by Fg2; Thunder and rain on a veranda by ezwa; SLR shutter by Smial. Software licences: [NOTICES.txt](NOTICES.txt).
