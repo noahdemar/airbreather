@@ -1,4 +1,4 @@
-# ИЗДЕЛИЕ 217
+# OBJECT 217
 
 A browser flight game. It is 1984, and a Soviet desert airfield has built a reconnaissance plane that flies at Mach 10. Start it cold, take off, refuel, plot a route over the Arctic, photograph Seattle and get home.
 
